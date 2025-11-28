@@ -1,3 +1,5 @@
+## OSACE Hackathon Project
+
 # Robot vs Human Image Classifier
 
 A deep learning image classifier that distinguishes between robots and humans using CNN with transfer learning (MobileNetV2).
